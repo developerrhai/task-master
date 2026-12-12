@@ -1,0 +1,8 @@
+/* Additions the server version needs; everything else comes from prototype.css. */
+#root > .app { align-items: stretch; }
+.boot { min-height: 100vh; display: grid; place-items: center; color: #6b7c91; }
+.account b { display: block; }
+.edialog .ebody { overflow-wrap: anywhere; }
+.edialog a.primary { display: inline-block; padding: 9px 13px; border-radius: 8px; color: #fff; text-decoration: none; }
+.edialog .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+#eng .etable a { color: #17718e; }

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
+
+backend/.storage/
+*.exe
+/backend/bin/
+*.log
+
+# Local only: server details, client material and internal notes
+deploy/
+docs/
+*.html
+!frontend/index.html
